@@ -356,7 +356,7 @@ jobs:
 
       - name: "Clone Source"
         run: |
-          git clone https://codeberg.org/DylanVanAssche/libssc.git source
+          git clone --branch preserved/54dd13e36d65c21263cf5b0f4a70c230a77b26bc https://github.com/yzddmr6/libssc.git source
           echo "✓ Source cloned"
 
       - name: "Apply Patch"
